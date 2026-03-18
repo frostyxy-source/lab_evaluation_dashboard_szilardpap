@@ -1,0 +1,2389 @@
+<?xml version='1.0' encoding='utf-8' ?>
+
+<!-- build 20261.26.0226.1626                               -->
+<workbook original-version='18.1' source-build='2026.1.0 (20261.26.0226.1626)' source-platform='win' version='18.1' xmlns:user='http://www.tableausoftware.com/xml/user'>
+  <document-format-change-manifest>
+    <AccessibleZoneTabOrder />
+    <AnimationOnByDefault />
+    <AutoCreateAndUpdateDSDPhoneLayouts />
+    <MarkAnimation />
+    <ObjectModelEncapsulateLegacy />
+    <ObjectModelTableType />
+    <SchemaViewerObjectModel />
+    <SetMembershipControl />
+    <SheetIdentifierTracking />
+    <WindowsPersistSimpleIdentifiers />
+    <WorksheetBackgroundTransparency />
+  </document-format-change-manifest>
+  <preferences>
+    <preference name='ui.encoding.shelf.height' value='24' />
+    <preference name='ui.shelf.height' value='26' />
+  </preferences>
+  <datasources>
+    <datasource caption='5_Adoption_By_Industry (AI_Global_Trends_Dataset)' inline='true' name='federated.18lz5ny1p4ypqa17nzsvq00ht3ag' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='AI_Global_Trends_Dataset' name='excel-direct.1vde1fk0hs5bca1fwzjgi14ah1cn'>
+            <connection class='excel-direct' cleaning='yes' compat='no' dataRefreshTime='' filename='D:/ironhackextra/tableau/AI_Global_Trends_Dataset.xlsx' interpretationMode='1' password='' server='' validate='no' />
+          </named-connection>
+        </named-connections>
+        <relation connection='excel-direct.1vde1fk0hs5bca1fwzjgi14ah1cn' name='5_Adoption_By_Industry' table='[&apos;5_Adoption_By_Industry$&apos;]' type='table'>
+          <columns gridOrigin='A1:G20:no:A1:G20:1' header='no' lost='0' outcome='1' processed='75'>
+            <column datatype='string' name='Industry Sector' ordinal='0' />
+            <column datatype='real' name='2022 Adoption %' ordinal='1' />
+            <column datatype='real' name='2023 Adoption %' ordinal='2' />
+            <column datatype='real' name='Early 2024 %' ordinal='3' />
+            <column datatype='real' name='Late 2024 %' ordinal='4' />
+            <column datatype='real' name='2025 %' ordinal='5' />
+            <column datatype='string' name='Key Data Points &amp; Source' ordinal='6' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[5_Adoption_By_Industry]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='integer' name='context'>2</attribute>
+              <attribute datatype='string' name='gridOrigin'>&quot;A1:G20:no:A1:G20:1&quot;</attribute>
+              <attribute datatype='integer' name='lost'>0</attribute>
+              <attribute datatype='integer' name='outcome'>1</attribute>
+              <attribute datatype='integer' name='processed'>75</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Industry Sector</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Industry Sector]</local-name>
+            <parent-name>[5_Adoption_By_Industry]</parent-name>
+            <remote-alias>Industry Sector</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RDE_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[5!Adoption!By!Industry_663F5F4A763A4B33AC20652FB1208573]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>2022 Adoption %</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[2022 Adoption %]</local-name>
+            <parent-name>[5_Adoption_By_Industry]</parent-name>
+            <remote-alias>2022 Adoption %</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;R8&quot;</attribute>
+            </attributes>
+            <object-id>[5!Adoption!By!Industry_663F5F4A763A4B33AC20652FB1208573]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>2023 Adoption %</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[2023 Adoption %]</local-name>
+            <parent-name>[5_Adoption_By_Industry]</parent-name>
+            <remote-alias>2023 Adoption %</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;R8&quot;</attribute>
+            </attributes>
+            <object-id>[5!Adoption!By!Industry_663F5F4A763A4B33AC20652FB1208573]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Early 2024 %</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[Early 2024 %]</local-name>
+            <parent-name>[5_Adoption_By_Industry]</parent-name>
+            <remote-alias>Early 2024 %</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;R8&quot;</attribute>
+            </attributes>
+            <object-id>[5!Adoption!By!Industry_663F5F4A763A4B33AC20652FB1208573]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Late 2024 %</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[Late 2024 %]</local-name>
+            <parent-name>[5_Adoption_By_Industry]</parent-name>
+            <remote-alias>Late 2024 %</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;R8&quot;</attribute>
+            </attributes>
+            <object-id>[5!Adoption!By!Industry_663F5F4A763A4B33AC20652FB1208573]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>2025 %</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[2025 %]</local-name>
+            <parent-name>[5_Adoption_By_Industry]</parent-name>
+            <remote-alias>2025 %</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;R8&quot;</attribute>
+            </attributes>
+            <object-id>[5!Adoption!By!Industry_663F5F4A763A4B33AC20652FB1208573]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Key Data Points &amp; Source</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Key Data Points &amp; Source]</local-name>
+            <parent-name>[5_Adoption_By_Industry]</parent-name>
+            <remote-alias>Key Data Points &amp; Source</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RDE_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[5!Adoption!By!Industry_663F5F4A763A4B33AC20652FB1208573]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column datatype='string' name='[Industry Sector]' role='dimension' type='nominal' />
+      <column caption='5_Adoption_By_Industry' datatype='table' name='[__tableau_internal_object_id__].[5!Adoption!By!Industry_663F5F4A763A4B33AC20652FB1208573]' role='measure' type='quantitative' />
+      <column-instance column='[Industry Sector]' derivation='None' name='[none:Industry Sector:nk]' pivot='key' type='nominal' />
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <style>
+        <style-rule element='mark'>
+          <encoding attr='color' field='[none:Industry Sector:nk]' type='palette'>
+            <map to='#499894'>
+              <bucket>&quot;Logistics &amp; Supply Chain&quot;</bucket>
+            </map>
+            <map to='#4e79a7'>
+              <bucket>&quot;Agriculture&quot;</bucket>
+            </map>
+            <map to='#59a14f'>
+              <bucket>&quot;Financial Services / BFSI&quot;</bucket>
+            </map>
+            <map to='#79706e'>
+              <bucket>&quot;Real Estate &amp; Const.&quot;</bucket>
+            </map>
+            <map to='#86bcb6'>
+              <bucket>&quot;Manufacturing&quot;</bucket>
+            </map>
+            <map to='#8cd17d'>
+              <bucket>&quot;Government &amp; Public&quot;</bucket>
+            </map>
+            <map to='#a0cbe8'>
+              <bucket>&quot;Education&quot;</bucket>
+            </map>
+            <map to='#b6992d'>
+              <bucket>&quot;Healthcare &amp; Pharma&quot;</bucket>
+            </map>
+            <map to='#bab0ac'>
+              <bucket>&quot;Retail &amp; Consumer Goods&quot;</bucket>
+            </map>
+            <map to='#d37295'>
+              <bucket>&quot;Technology / Software&quot;</bucket>
+            </map>
+            <map to='#e15759'>
+              <bucket>&quot;Media &amp; Telecom&quot;</bucket>
+            </map>
+            <map to='#f1ce63'>
+              <bucket>&quot;Legal Services&quot;</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>&quot;Energy &amp; Materials&quot;</bucket>
+            </map>
+            <map to='#ff9d9a'>
+              <bucket>&quot;Professional Services&quot;</bucket>
+            </map>
+            <map to='#ffbe7d'>
+              <bucket>&quot;Environment / Climate&quot;</bucket>
+            </map>
+          </encoding>
+        </style-rule>
+      </style>
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;Germany&quot;' />
+      </semantic-values>
+      <date-options start-of-week='monday' />
+      <object-graph>
+        <objects>
+          <object caption='5_Adoption_By_Industry' id='5!Adoption!By!Industry_663F5F4A763A4B33AC20652FB1208573'>
+            <properties context=''>
+              <relation connection='excel-direct.1vde1fk0hs5bca1fwzjgi14ah1cn' name='5_Adoption_By_Industry' table='[&apos;5_Adoption_By_Industry$&apos;]' type='table'>
+                <columns gridOrigin='A1:G20:no:A1:G20:1' header='no' lost='0' outcome='1' processed='75'>
+                  <column datatype='string' name='Industry Sector' ordinal='0' />
+                  <column datatype='real' name='2022 Adoption %' ordinal='1' />
+                  <column datatype='real' name='2023 Adoption %' ordinal='2' />
+                  <column datatype='real' name='Early 2024 %' ordinal='3' />
+                  <column datatype='real' name='Late 2024 %' ordinal='4' />
+                  <column datatype='real' name='2025 %' ordinal='5' />
+                  <column datatype='string' name='Key Data Points &amp; Source' ordinal='6' />
+                </columns>
+              </relation>
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+    <datasource caption='ai_adoption_dataset' inline='true' name='federated.0ddgp5u1xewnda1gdzdrr0lbz5rg' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='AI_Global_Trends_Dataset' name='excel-direct.1ynqma503tv43h12blfow0kz584p'>
+            <connection class='excel-direct' cleaning='yes' compat='no' dataRefreshTime='' filename='D:/ironhackextra/tableau/AI_Global_Trends_Dataset.xlsx' interpretationMode='1' password='' server='' validate='no' />
+          </named-connection>
+        </named-connections>
+        <relation connection='excel-direct.1ynqma503tv43h12blfow0kz584p' name='5_Adoption_By_Industry' table='[&apos;5_Adoption_By_Industry$&apos;]' type='table'>
+          <columns gridOrigin='A1:G20:no:A1:G20:1' lost='0' outcome='1' processed='75'>
+            <column datatype='string' name='Industry Sector' ordinal='0' />
+            <column datatype='real' name='2022 Adoption %' ordinal='1' />
+            <column datatype='real' name='2023 Adoption %' ordinal='2' />
+            <column datatype='real' name='Early 2024 %' ordinal='3' />
+            <column datatype='real' name='Late 2024 %' ordinal='4' />
+            <column datatype='real' name='2025 %' ordinal='5' />
+            <column datatype='string' name='Key Data Points &amp; Source' ordinal='6' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[5_Adoption_By_Industry]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='integer' name='context'>2</attribute>
+              <attribute datatype='string' name='gridOrigin'>&quot;A1:G20:no:A1:G20:1&quot;</attribute>
+              <attribute datatype='integer' name='lost'>0</attribute>
+              <attribute datatype='integer' name='outcome'>1</attribute>
+              <attribute datatype='integer' name='processed'>75</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Industry Sector</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Industry Sector]</local-name>
+            <parent-name>[5_Adoption_By_Industry]</parent-name>
+            <remote-alias>Industry Sector</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RDE_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[5!Adoption!By!Industry_61B92DEA06B64E0489263B974D8FBDF6]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>2022 Adoption %</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[2022 Adoption %]</local-name>
+            <parent-name>[5_Adoption_By_Industry]</parent-name>
+            <remote-alias>2022 Adoption %</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;R8&quot;</attribute>
+            </attributes>
+            <object-id>[5!Adoption!By!Industry_61B92DEA06B64E0489263B974D8FBDF6]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>2023 Adoption %</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[2023 Adoption %]</local-name>
+            <parent-name>[5_Adoption_By_Industry]</parent-name>
+            <remote-alias>2023 Adoption %</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;R8&quot;</attribute>
+            </attributes>
+            <object-id>[5!Adoption!By!Industry_61B92DEA06B64E0489263B974D8FBDF6]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Early 2024 %</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[Early 2024 %]</local-name>
+            <parent-name>[5_Adoption_By_Industry]</parent-name>
+            <remote-alias>Early 2024 %</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;R8&quot;</attribute>
+            </attributes>
+            <object-id>[5!Adoption!By!Industry_61B92DEA06B64E0489263B974D8FBDF6]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Late 2024 %</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[Late 2024 %]</local-name>
+            <parent-name>[5_Adoption_By_Industry]</parent-name>
+            <remote-alias>Late 2024 %</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;R8&quot;</attribute>
+            </attributes>
+            <object-id>[5!Adoption!By!Industry_61B92DEA06B64E0489263B974D8FBDF6]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>2025 %</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[2025 %]</local-name>
+            <parent-name>[5_Adoption_By_Industry]</parent-name>
+            <remote-alias>2025 %</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;R8&quot;</attribute>
+            </attributes>
+            <object-id>[5!Adoption!By!Industry_61B92DEA06B64E0489263B974D8FBDF6]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Key Data Points &amp; Source</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Key Data Points &amp; Source]</local-name>
+            <parent-name>[5_Adoption_By_Industry]</parent-name>
+            <remote-alias>Key Data Points &amp; Source</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RDE_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[5!Adoption!By!Industry_61B92DEA06B64E0489263B974D8FBDF6]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='2025 %1' datatype='real' name='[2025 %]' role='measure' type='quantitative' />
+      <column caption='5_Adoption_By_Industry' datatype='table' name='[__tableau_internal_object_id__].[5!Adoption!By!Industry_61B92DEA06B64E0489263B974D8FBDF6]' role='measure' type='quantitative' />
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;Germany&quot;' />
+      </semantic-values>
+      <date-options start-of-week='monday' />
+      <object-graph>
+        <objects>
+          <object caption='5_Adoption_By_Industry' id='5!Adoption!By!Industry_61B92DEA06B64E0489263B974D8FBDF6'>
+            <properties context=''>
+              <relation connection='excel-direct.1ynqma503tv43h12blfow0kz584p' name='5_Adoption_By_Industry' table='[&apos;5_Adoption_By_Industry$&apos;]' type='table'>
+                <columns gridOrigin='A1:G20:no:A1:G20:1' lost='0' outcome='1' processed='75'>
+                  <column datatype='string' name='Industry Sector' ordinal='0' />
+                  <column datatype='real' name='2022 Adoption %' ordinal='1' />
+                  <column datatype='real' name='2023 Adoption %' ordinal='2' />
+                  <column datatype='real' name='Early 2024 %' ordinal='3' />
+                  <column datatype='real' name='Late 2024 %' ordinal='4' />
+                  <column datatype='real' name='2025 %' ordinal='5' />
+                  <column datatype='string' name='Key Data Points &amp; Source' ordinal='6' />
+                </columns>
+              </relation>
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+    <datasource caption='4_Investment_By_Country (AI_Global_Trends_Dataset)' inline='true' name='federated.0brkpdi06914bw1du3uio1gc3gtq' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='AI_Global_Trends_Dataset' name='excel-direct.1notsxo0vo7g2n1e6h2fn1lozem6'>
+            <connection class='excel-direct' cleaning='yes' compat='no' dataRefreshTime='' filename='D:/ironhackextra/tableau/AI_Global_Trends_Dataset.xlsx' interpretationMode='1' password='' server='' validate='no' />
+          </named-connection>
+        </named-connections>
+        <relation connection='excel-direct.1notsxo0vo7g2n1e6h2fn1lozem6' name='4_Investment_By_Country' table='[&apos;4_Investment_By_Country$&apos;]' type='table'>
+          <columns gridOrigin='A1:H18:no:A1:H18:1' header='no' lost='0' outcome='1' processed='75'>
+            <column datatype='string' name='Country / Region' ordinal='0' />
+            <column datatype='real' name='2019 ($B)' ordinal='1' />
+            <column datatype='real' name='2020 ($B)' ordinal='2' />
+            <column datatype='real' name='2021 ($B)' ordinal='3' />
+            <column datatype='real' name='2022 ($B)' ordinal='4' />
+            <column datatype='real' name='2023 ($B)' ordinal='5' />
+            <column datatype='real' name='2024 ($B)' ordinal='6' />
+            <column datatype='string' name='Notes' ordinal='7' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[4_Investment_By_Country]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='integer' name='context'>2</attribute>
+              <attribute datatype='string' name='gridOrigin'>&quot;A1:H18:no:A1:H18:1&quot;</attribute>
+              <attribute datatype='integer' name='lost'>0</attribute>
+              <attribute datatype='integer' name='outcome'>1</attribute>
+              <attribute datatype='integer' name='processed'>75</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Country / Region</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Country / Region]</local-name>
+            <parent-name>[4_Investment_By_Country]</parent-name>
+            <remote-alias>Country / Region</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RDE_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[4!Investment!By!Country_613A5742C21B4A4F94008CBE98AA1BB0]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>2019 ($B)</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[2019 ($B)]</local-name>
+            <parent-name>[4_Investment_By_Country]</parent-name>
+            <remote-alias>2019 ($B)</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;R8&quot;</attribute>
+            </attributes>
+            <object-id>[4!Investment!By!Country_613A5742C21B4A4F94008CBE98AA1BB0]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>2020 ($B)</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[2020 ($B)]</local-name>
+            <parent-name>[4_Investment_By_Country]</parent-name>
+            <remote-alias>2020 ($B)</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;R8&quot;</attribute>
+            </attributes>
+            <object-id>[4!Investment!By!Country_613A5742C21B4A4F94008CBE98AA1BB0]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>2021 ($B)</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[2021 ($B)]</local-name>
+            <parent-name>[4_Investment_By_Country]</parent-name>
+            <remote-alias>2021 ($B)</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;R8&quot;</attribute>
+            </attributes>
+            <object-id>[4!Investment!By!Country_613A5742C21B4A4F94008CBE98AA1BB0]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>2022 ($B)</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[2022 ($B)]</local-name>
+            <parent-name>[4_Investment_By_Country]</parent-name>
+            <remote-alias>2022 ($B)</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;R8&quot;</attribute>
+            </attributes>
+            <object-id>[4!Investment!By!Country_613A5742C21B4A4F94008CBE98AA1BB0]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>2023 ($B)</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[2023 ($B)]</local-name>
+            <parent-name>[4_Investment_By_Country]</parent-name>
+            <remote-alias>2023 ($B)</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;R8&quot;</attribute>
+            </attributes>
+            <object-id>[4!Investment!By!Country_613A5742C21B4A4F94008CBE98AA1BB0]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>2024 ($B)</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[2024 ($B)]</local-name>
+            <parent-name>[4_Investment_By_Country]</parent-name>
+            <remote-alias>2024 ($B)</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;R8&quot;</attribute>
+            </attributes>
+            <object-id>[4!Investment!By!Country_613A5742C21B4A4F94008CBE98AA1BB0]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Notes</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Notes]</local-name>
+            <parent-name>[4_Investment_By_Country]</parent-name>
+            <remote-alias>Notes</remote-alias>
+            <ordinal>7</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RDE_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[4!Investment!By!Country_613A5742C21B4A4F94008CBE98AA1BB0]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column datatype='string' name='[Country / Region]' role='dimension' semantic-role='[Country].[ISO3166_2]' type='nominal' />
+      <column caption='Investment_data' datatype='table' name='[__tableau_internal_object_id__].[4!Investment!By!Country_613A5742C21B4A4F94008CBE98AA1BB0]' role='measure' type='quantitative' />
+      <column-instance column='[Country / Region]' derivation='None' name='[none:Country / Region:nk]' pivot='key' type='nominal' />
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <style>
+        <style-rule element='mark'>
+          <encoding attr='color' field='[none:Country / Region:nk]' type='palette'>
+            <map to='#499894'>
+              <bucket>&quot;Japan&quot;</bucket>
+            </map>
+            <map to='#4e79a7'>
+              <bucket>%many-values%</bucket>
+            </map>
+            <map to='#59a14f'>
+              <bucket>&quot;France&quot;</bucket>
+            </map>
+            <map to='#79706e'>
+              <bucket>&quot;United Kingdom&quot;</bucket>
+            </map>
+            <map to='#86bcb6'>
+              <bucket>&quot;of which: GenAI&quot;</bucket>
+            </map>
+            <map to='#8cd17d'>
+              <bucket>&quot;Germany&quot;</bucket>
+            </map>
+            <map to='#a0cbe8'>
+              <bucket>&quot;Canada&quot;</bucket>
+            </map>
+            <map to='#b6992d'>
+              <bucket>&quot;Global Total (Corp)&quot;</bucket>
+            </map>
+            <map to='#bab0ac'>
+              <bucket>&quot;United States&quot;</bucket>
+            </map>
+            <map to='#e15759'>
+              <bucket>&quot;Singapore&quot;</bucket>
+            </map>
+            <map to='#f1ce63'>
+              <bucket>&quot;India&quot;</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>&quot;China&quot;</bucket>
+            </map>
+            <map to='#ff9d9a'>
+              <bucket>&quot;South Korea&quot;</bucket>
+            </map>
+            <map to='#ffbe7d'>
+              <bucket>&quot;European Union&quot;</bucket>
+            </map>
+          </encoding>
+        </style-rule>
+      </style>
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;Germany&quot;' />
+      </semantic-values>
+      <date-options start-of-week='monday' />
+      <object-graph>
+        <objects>
+          <object caption='Investment_data' id='4!Investment!By!Country_613A5742C21B4A4F94008CBE98AA1BB0'>
+            <properties context=''>
+              <relation connection='excel-direct.1notsxo0vo7g2n1e6h2fn1lozem6' name='4_Investment_By_Country' table='[&apos;4_Investment_By_Country$&apos;]' type='table'>
+                <columns gridOrigin='A1:H18:no:A1:H18:1' header='no' lost='0' outcome='1' processed='75'>
+                  <column datatype='string' name='Country / Region' ordinal='0' />
+                  <column datatype='real' name='2019 ($B)' ordinal='1' />
+                  <column datatype='real' name='2020 ($B)' ordinal='2' />
+                  <column datatype='real' name='2021 ($B)' ordinal='3' />
+                  <column datatype='real' name='2022 ($B)' ordinal='4' />
+                  <column datatype='real' name='2023 ($B)' ordinal='5' />
+                  <column datatype='real' name='2024 ($B)' ordinal='6' />
+                  <column datatype='string' name='Notes' ordinal='7' />
+                </columns>
+              </relation>
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+    <datasource caption='4_Investment_By_Country (AI_Global_Trends_Dataset) (2)' inline='true' name='federated.1ur8ly61aa3ien1g14bup0pptwuy' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='AI_Global_Trends_Dataset' name='excel-direct.0glmd0e1y67xkm13zoye40hwktxj'>
+            <connection class='excel-direct' cleaning='yes' compat='no' dataRefreshTime='' filename='D:/ironhackextra/tableau/AI_Global_Trends_Dataset.xlsx' interpretationMode='1' password='' server='' validate='no' />
+          </named-connection>
+        </named-connections>
+        <relation connection='excel-direct.0glmd0e1y67xkm13zoye40hwktxj' name='4_Investment_By_Country' table='[&apos;4_Investment_By_Country$&apos;]' type='table'>
+          <columns gridOrigin='A1:H18:no:A1:H18:1' header='no' lost='0' outcome='1' processed='75'>
+            <column datatype='string' name='Country / Region' ordinal='0' />
+            <column datatype='real' name='2019 ($B)' ordinal='1' />
+            <column datatype='real' name='2020 ($B)' ordinal='2' />
+            <column datatype='real' name='2021 ($B)' ordinal='3' />
+            <column datatype='real' name='2022 ($B)' ordinal='4' />
+            <column datatype='real' name='2023 ($B)' ordinal='5' />
+            <column datatype='real' name='2024 ($B)' ordinal='6' />
+            <column datatype='string' name='Notes' ordinal='7' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[4_Investment_By_Country]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='integer' name='context'>2</attribute>
+              <attribute datatype='string' name='gridOrigin'>&quot;A1:H18:no:A1:H18:1&quot;</attribute>
+              <attribute datatype='integer' name='lost'>0</attribute>
+              <attribute datatype='integer' name='outcome'>1</attribute>
+              <attribute datatype='integer' name='processed'>75</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Country / Region</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Country / Region]</local-name>
+            <parent-name>[4_Investment_By_Country]</parent-name>
+            <remote-alias>Country / Region</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RDE_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[4!Investment!By!Country_27838D739C5746829405A4E2233ADFE0]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>2019 ($B)</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[2019 ($B)]</local-name>
+            <parent-name>[4_Investment_By_Country]</parent-name>
+            <remote-alias>2019 ($B)</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;R8&quot;</attribute>
+            </attributes>
+            <object-id>[4!Investment!By!Country_27838D739C5746829405A4E2233ADFE0]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>2020 ($B)</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[2020 ($B)]</local-name>
+            <parent-name>[4_Investment_By_Country]</parent-name>
+            <remote-alias>2020 ($B)</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;R8&quot;</attribute>
+            </attributes>
+            <object-id>[4!Investment!By!Country_27838D739C5746829405A4E2233ADFE0]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>2021 ($B)</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[2021 ($B)]</local-name>
+            <parent-name>[4_Investment_By_Country]</parent-name>
+            <remote-alias>2021 ($B)</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;R8&quot;</attribute>
+            </attributes>
+            <object-id>[4!Investment!By!Country_27838D739C5746829405A4E2233ADFE0]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>2022 ($B)</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[2022 ($B)]</local-name>
+            <parent-name>[4_Investment_By_Country]</parent-name>
+            <remote-alias>2022 ($B)</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;R8&quot;</attribute>
+            </attributes>
+            <object-id>[4!Investment!By!Country_27838D739C5746829405A4E2233ADFE0]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>2023 ($B)</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[2023 ($B)]</local-name>
+            <parent-name>[4_Investment_By_Country]</parent-name>
+            <remote-alias>2023 ($B)</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;R8&quot;</attribute>
+            </attributes>
+            <object-id>[4!Investment!By!Country_27838D739C5746829405A4E2233ADFE0]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>2024 ($B)</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[2024 ($B)]</local-name>
+            <parent-name>[4_Investment_By_Country]</parent-name>
+            <remote-alias>2024 ($B)</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;R8&quot;</attribute>
+            </attributes>
+            <object-id>[4!Investment!By!Country_27838D739C5746829405A4E2233ADFE0]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Notes</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Notes]</local-name>
+            <parent-name>[4_Investment_By_Country]</parent-name>
+            <remote-alias>Notes</remote-alias>
+            <ordinal>7</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RDE_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[4!Investment!By!Country_27838D739C5746829405A4E2233ADFE0]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column aggregation='Sum' datatype='real' name='[2024 ($B)]' role='dimension' type='ordinal' />
+      <column datatype='string' name='[Country / Region]' role='dimension' semantic-role='[Country].[ISO3166_2]' type='nominal' />
+      <column caption='4_Investment_By_Country' datatype='table' name='[__tableau_internal_object_id__].[4!Investment!By!Country_27838D739C5746829405A4E2233ADFE0]' role='measure' type='quantitative' />
+      <column-instance column='[Country / Region]' derivation='None' name='[none:Country / Region:nk]' pivot='key' type='nominal' />
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <style>
+        <style-rule element='mark'>
+          <encoding attr='color' field='[none:Country / Region:nk]' type='palette'>
+            <map to='#4e79a7'>
+              <bucket>%many-values%</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>%null%</bucket>
+            </map>
+          </encoding>
+        </style-rule>
+      </style>
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;Germany&quot;' />
+      </semantic-values>
+      <date-options start-of-week='monday' />
+      <object-graph>
+        <objects>
+          <object caption='4_Investment_By_Country' id='4!Investment!By!Country_27838D739C5746829405A4E2233ADFE0'>
+            <properties context=''>
+              <relation connection='excel-direct.0glmd0e1y67xkm13zoye40hwktxj' name='4_Investment_By_Country' table='[&apos;4_Investment_By_Country$&apos;]' type='table'>
+                <columns gridOrigin='A1:H18:no:A1:H18:1' header='no' lost='0' outcome='1' processed='75'>
+                  <column datatype='string' name='Country / Region' ordinal='0' />
+                  <column datatype='real' name='2019 ($B)' ordinal='1' />
+                  <column datatype='real' name='2020 ($B)' ordinal='2' />
+                  <column datatype='real' name='2021 ($B)' ordinal='3' />
+                  <column datatype='real' name='2022 ($B)' ordinal='4' />
+                  <column datatype='real' name='2023 ($B)' ordinal='5' />
+                  <column datatype='real' name='2024 ($B)' ordinal='6' />
+                  <column datatype='string' name='Notes' ordinal='7' />
+                </columns>
+              </relation>
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+    <datasource caption='AI_Global_Trends_Dataset' inline='true' name='federated.0smx3870w649gq1gppx1p1065dlp' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='AI_Global_Trends_Dataset' name='excel-direct.1kz2tm20q7y0ly18y1wc61hojcjg'>
+            <connection class='excel-direct' cleaning='yes' compat='no' dataRefreshTime='' filename='D:/ironhackextra/tableau/AI_Global_Trends_Dataset.xlsx' interpretationMode='1' password='' server='' validate='no' />
+          </named-connection>
+        </named-connections>
+        <relation connection='excel-direct.1kz2tm20q7y0ly18y1wc61hojcjg' name='5_Adoption_By_Industry' table='[&apos;5_Adoption_By_Industry$&apos;]' type='table'>
+          <columns gridOrigin='A1:G20:no:A1:G20:1' header='no' lost='0' outcome='1' processed='75'>
+            <column datatype='string' name='Industry Sector' ordinal='0' />
+            <column datatype='real' name='2022 Adoption %' ordinal='1' />
+            <column datatype='real' name='2023 Adoption %' ordinal='2' />
+            <column datatype='real' name='Early 2024 %' ordinal='3' />
+            <column datatype='real' name='Late 2024 %' ordinal='4' />
+            <column datatype='real' name='2025 %' ordinal='5' />
+            <column datatype='string' name='Key Data Points &amp; Source' ordinal='6' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[5_Adoption_By_Industry]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='integer' name='context'>2</attribute>
+              <attribute datatype='string' name='gridOrigin'>&quot;A1:G20:no:A1:G20:1&quot;</attribute>
+              <attribute datatype='integer' name='lost'>0</attribute>
+              <attribute datatype='integer' name='outcome'>1</attribute>
+              <attribute datatype='integer' name='processed'>75</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Industry Sector</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Industry Sector]</local-name>
+            <parent-name>[5_Adoption_By_Industry]</parent-name>
+            <remote-alias>Industry Sector</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RDE_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[5!Adoption!By!Industry_4B5107298E994BF7B9C2ACC38F8BCF1A]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>2022 Adoption %</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[2022 Adoption %]</local-name>
+            <parent-name>[5_Adoption_By_Industry]</parent-name>
+            <remote-alias>2022 Adoption %</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;R8&quot;</attribute>
+            </attributes>
+            <object-id>[5!Adoption!By!Industry_4B5107298E994BF7B9C2ACC38F8BCF1A]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>2023 Adoption %</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[2023 Adoption %]</local-name>
+            <parent-name>[5_Adoption_By_Industry]</parent-name>
+            <remote-alias>2023 Adoption %</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;R8&quot;</attribute>
+            </attributes>
+            <object-id>[5!Adoption!By!Industry_4B5107298E994BF7B9C2ACC38F8BCF1A]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Early 2024 %</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[Early 2024 %]</local-name>
+            <parent-name>[5_Adoption_By_Industry]</parent-name>
+            <remote-alias>Early 2024 %</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;R8&quot;</attribute>
+            </attributes>
+            <object-id>[5!Adoption!By!Industry_4B5107298E994BF7B9C2ACC38F8BCF1A]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Late 2024 %</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[Late 2024 %]</local-name>
+            <parent-name>[5_Adoption_By_Industry]</parent-name>
+            <remote-alias>Late 2024 %</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;R8&quot;</attribute>
+            </attributes>
+            <object-id>[5!Adoption!By!Industry_4B5107298E994BF7B9C2ACC38F8BCF1A]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>2025 %</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[2025 %]</local-name>
+            <parent-name>[5_Adoption_By_Industry]</parent-name>
+            <remote-alias>2025 %</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;R8&quot;</attribute>
+            </attributes>
+            <object-id>[5!Adoption!By!Industry_4B5107298E994BF7B9C2ACC38F8BCF1A]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Key Data Points &amp; Source</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Key Data Points &amp; Source]</local-name>
+            <parent-name>[5_Adoption_By_Industry]</parent-name>
+            <remote-alias>Key Data Points &amp; Source</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RDE_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[5!Adoption!By!Industry_4B5107298E994BF7B9C2ACC38F8BCF1A]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='5_Adoption_By_Industry' datatype='table' name='[__tableau_internal_object_id__].[5!Adoption!By!Industry_4B5107298E994BF7B9C2ACC38F8BCF1A]' role='measure' type='quantitative' />
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;Germany&quot;' />
+      </semantic-values>
+      <date-options start-of-week='monday' />
+      <object-graph>
+        <objects>
+          <object caption='5_Adoption_By_Industry' id='5!Adoption!By!Industry_4B5107298E994BF7B9C2ACC38F8BCF1A'>
+            <properties context=''>
+              <relation connection='excel-direct.1kz2tm20q7y0ly18y1wc61hojcjg' name='5_Adoption_By_Industry' table='[&apos;5_Adoption_By_Industry$&apos;]' type='table'>
+                <columns gridOrigin='A1:G20:no:A1:G20:1' header='no' lost='0' outcome='1' processed='75'>
+                  <column datatype='string' name='Industry Sector' ordinal='0' />
+                  <column datatype='real' name='2022 Adoption %' ordinal='1' />
+                  <column datatype='real' name='2023 Adoption %' ordinal='2' />
+                  <column datatype='real' name='Early 2024 %' ordinal='3' />
+                  <column datatype='real' name='Late 2024 %' ordinal='4' />
+                  <column datatype='real' name='2025 %' ordinal='5' />
+                  <column datatype='string' name='Key Data Points &amp; Source' ordinal='6' />
+                </columns>
+              </relation>
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+    <datasource caption='ai_adoption_dataset (copy)' inline='true' name='federated.0ddgp5u1xewnda1gdzdrr0lbz5rg (copy)' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='AI_Global_Trends_Dataset' name='excel-direct.1ynqma503tv43h12blfow0kz584p (copy)'>
+            <connection class='excel-direct' cleaning='yes' compat='no' dataRefreshTime='' filename='D:/ironhackextra/tableau/AI_Global_Trends_Dataset.xlsx' interpretationMode='1' password='' server='' validate='no' />
+          </named-connection>
+        </named-connections>
+        <relation connection='excel-direct.1ynqma503tv43h12blfow0kz584p (copy)' name='5_Adoption_By_Industry' table='[&apos;5_Adoption_By_Industry$&apos;]' type='table'>
+          <columns gridOrigin='A1:G20:no:A1:G20:1' lost='0' outcome='1' processed='75'>
+            <column datatype='string' name='Industry Sector' ordinal='0' />
+            <column datatype='real' name='2022 Adoption %' ordinal='1' />
+            <column datatype='real' name='2023 Adoption %' ordinal='2' />
+            <column datatype='real' name='Early 2024 %' ordinal='3' />
+            <column datatype='real' name='Late 2024 %' ordinal='4' />
+            <column datatype='real' name='2025 %' ordinal='5' />
+            <column datatype='string' name='Key Data Points &amp; Source' ordinal='6' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[5_Adoption_By_Industry]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='integer' name='context'>2</attribute>
+              <attribute datatype='string' name='gridOrigin'>&quot;A1:G20:no:A1:G20:1&quot;</attribute>
+              <attribute datatype='integer' name='lost'>0</attribute>
+              <attribute datatype='integer' name='outcome'>1</attribute>
+              <attribute datatype='integer' name='processed'>75</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Industry Sector</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Industry Sector]</local-name>
+            <parent-name>[5_Adoption_By_Industry]</parent-name>
+            <remote-alias>Industry Sector</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RDE_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[5!Adoption!By!Industry_61B92DEA06B64E0489263B974D8FBDF6]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>2022 Adoption %</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[2022 Adoption %]</local-name>
+            <parent-name>[5_Adoption_By_Industry]</parent-name>
+            <remote-alias>2022 Adoption %</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;R8&quot;</attribute>
+            </attributes>
+            <object-id>[5!Adoption!By!Industry_61B92DEA06B64E0489263B974D8FBDF6]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>2023 Adoption %</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[2023 Adoption %]</local-name>
+            <parent-name>[5_Adoption_By_Industry]</parent-name>
+            <remote-alias>2023 Adoption %</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;R8&quot;</attribute>
+            </attributes>
+            <object-id>[5!Adoption!By!Industry_61B92DEA06B64E0489263B974D8FBDF6]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Early 2024 %</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[Early 2024 %]</local-name>
+            <parent-name>[5_Adoption_By_Industry]</parent-name>
+            <remote-alias>Early 2024 %</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;R8&quot;</attribute>
+            </attributes>
+            <object-id>[5!Adoption!By!Industry_61B92DEA06B64E0489263B974D8FBDF6]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Late 2024 %</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[Late 2024 %]</local-name>
+            <parent-name>[5_Adoption_By_Industry]</parent-name>
+            <remote-alias>Late 2024 %</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;R8&quot;</attribute>
+            </attributes>
+            <object-id>[5!Adoption!By!Industry_61B92DEA06B64E0489263B974D8FBDF6]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>2025 %</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[2025 %]</local-name>
+            <parent-name>[5_Adoption_By_Industry]</parent-name>
+            <remote-alias>2025 %</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;R8&quot;</attribute>
+            </attributes>
+            <object-id>[5!Adoption!By!Industry_61B92DEA06B64E0489263B974D8FBDF6]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Key Data Points &amp; Source</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Key Data Points &amp; Source]</local-name>
+            <parent-name>[5_Adoption_By_Industry]</parent-name>
+            <remote-alias>Key Data Points &amp; Source</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RDE_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[5!Adoption!By!Industry_61B92DEA06B64E0489263B974D8FBDF6]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='2025 %1' datatype='real' name='[2025 %]' role='measure' type='quantitative' />
+      <column caption='5_Adoption_By_Industry' datatype='table' name='[__tableau_internal_object_id__].[5!Adoption!By!Industry_61B92DEA06B64E0489263B974D8FBDF6]' role='measure' type='quantitative' />
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;Germany&quot;' />
+      </semantic-values>
+      <date-options start-of-week='monday' />
+      <object-graph>
+        <objects>
+          <object caption='5_Adoption_By_Industry' id='5!Adoption!By!Industry_61B92DEA06B64E0489263B974D8FBDF6'>
+            <properties context=''>
+              <relation connection='excel-direct.1ynqma503tv43h12blfow0kz584p (copy)' name='5_Adoption_By_Industry' table='[&apos;5_Adoption_By_Industry$&apos;]' type='table'>
+                <columns gridOrigin='A1:G20:no:A1:G20:1' lost='0' outcome='1' processed='75'>
+                  <column datatype='string' name='Industry Sector' ordinal='0' />
+                  <column datatype='real' name='2022 Adoption %' ordinal='1' />
+                  <column datatype='real' name='2023 Adoption %' ordinal='2' />
+                  <column datatype='real' name='Early 2024 %' ordinal='3' />
+                  <column datatype='real' name='Late 2024 %' ordinal='4' />
+                  <column datatype='real' name='2025 %' ordinal='5' />
+                  <column datatype='string' name='Key Data Points &amp; Source' ordinal='6' />
+                </columns>
+              </relation>
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+  </datasources>
+  <actions>
+    <action caption='Filter 1 (generated)' name='[Action1_9474C7E8A4F2402E9BBE16965F093E74]'>
+      <activation auto-clear='true' type='on-select' />
+      <source dashboard='Dashboard 1' type='sheet' worksheet='AI Adoption by Industry 2025' />
+      <command command='tsc:tsl-filter'>
+        <param name='special-fields' value='all' />
+        <param name='target' value='Dashboard 1' />
+      </command>
+    </action>
+  </actions>
+  <worksheets>
+    <worksheet name='AI Adoption by Industry 2025'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='ai_adoption_dataset' name='federated.0ddgp5u1xewnda1gdzdrr0lbz5rg' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0ddgp5u1xewnda1gdzdrr0lbz5rg'>
+            <column caption='2025 %1' datatype='real' name='[2025 %]' role='measure' type='quantitative' />
+            <column-instance column='[2025 %]' derivation='None' name='[none:2025 %:ok]' pivot='key' type='ordinal' />
+            <column-instance column='[2025 %]' derivation='Sum' name='[sum:2025 %:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <format attr='title' class='0' field='[federated.0ddgp5u1xewnda1gdzdrr0lbz5rg].[sum:2025 %:qk]' scope='rows' value='2025' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.0ddgp5u1xewnda1gdzdrr0lbz5rg].[none:2025 %:ok]' />
+            </encodings>
+          </pane>
+        </panes>
+        <rows>[federated.0ddgp5u1xewnda1gdzdrr0lbz5rg].[sum:2025 %:qk]</rows>
+        <cols>[federated.0ddgp5u1xewnda1gdzdrr0lbz5rg].[none:2025 %:ok]</cols>
+      </table>
+      <simple-id uuid='{3208CE02-9C5B-47E5-BEE6-C3695C073ADB}' />
+    </worksheet>
+    <worksheet name='AI Investment by Country 2024'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='4_Investment_By_Country (AI_Global_Trends_Dataset)' name='federated.0brkpdi06914bw1du3uio1gc3gtq' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0brkpdi06914bw1du3uio1gc3gtq'>
+            <column datatype='real' name='[2024 ($B)]' role='measure' type='quantitative' />
+            <column datatype='string' name='[Country / Region]' role='dimension' semantic-role='[Country].[ISO3166_2]' type='nominal' />
+            <column-instance column='[Country / Region]' derivation='None' name='[none:Country / Region:nk]' pivot='key' type='nominal' />
+            <column-instance column='[2024 ($B)]' derivation='Sum' name='[sum:2024 ($B):qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.0brkpdi06914bw1du3uio1gc3gtq].[none:Country / Region:nk]' />
+            </encodings>
+          </pane>
+        </panes>
+        <rows>[federated.0brkpdi06914bw1du3uio1gc3gtq].[sum:2024 ($B):qk]</rows>
+        <cols>[federated.0brkpdi06914bw1du3uio1gc3gtq].[none:Country / Region:nk]</cols>
+      </table>
+      <simple-id uuid='{83BD14E1-EC19-4576-B9E1-E11FB317A92D}' />
+    </worksheet>
+    <worksheet name='Adoption Trends by Year'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='5_Adoption_By_Industry (AI_Global_Trends_Dataset)' name='federated.18lz5ny1p4ypqa17nzsvq00ht3ag' />
+          </datasources>
+          <datasource-dependencies datasource='federated.18lz5ny1p4ypqa17nzsvq00ht3ag'>
+            <column datatype='real' name='[2022 Adoption %]' role='measure' type='quantitative' />
+            <column datatype='real' name='[2023 Adoption %]' role='measure' type='quantitative' />
+            <column datatype='real' name='[2025 %]' role='measure' type='quantitative' />
+            <column datatype='real' name='[Early 2024 %]' role='measure' type='quantitative' />
+            <column datatype='string' name='[Industry Sector]' role='dimension' type='nominal' />
+            <column datatype='real' name='[Late 2024 %]' role='measure' type='quantitative' />
+            <column-instance column='[Industry Sector]' derivation='None' name='[none:Industry Sector:nk]' pivot='key' type='nominal' />
+            <column-instance column='[2022 Adoption %]' derivation='Sum' name='[sum:2022 Adoption %:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[2023 Adoption %]' derivation='Sum' name='[sum:2023 Adoption %:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[2025 %]' derivation='Sum' name='[sum:2025 %:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Early 2024 %]' derivation='Sum' name='[sum:Early 2024 %:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Late 2024 %]' derivation='Sum' name='[sum:Late 2024 %:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.18lz5ny1p4ypqa17nzsvq00ht3ag].[:Measure Names]'>
+            <groupfilter function='union' user:op='manual'>
+              <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.18lz5ny1p4ypqa17nzsvq00ht3ag].[sum:2022 Adoption \%:qk]&quot;' />
+              <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.18lz5ny1p4ypqa17nzsvq00ht3ag].[sum:2023 Adoption \%:qk]&quot;' />
+              <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.18lz5ny1p4ypqa17nzsvq00ht3ag].[sum:2025 \%:qk]&quot;' />
+              <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.18lz5ny1p4ypqa17nzsvq00ht3ag].[sum:Early 2024 \%:qk]&quot;' />
+              <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.18lz5ny1p4ypqa17nzsvq00ht3ag].[sum:Late 2024 \%:qk]&quot;' />
+            </groupfilter>
+          </filter>
+          <filter class='categorical' column='[federated.18lz5ny1p4ypqa17nzsvq00ht3ag].[none:Industry Sector:nk]'>
+            <groupfilter function='except' user:ui-domain='database' user:ui-enumeration='exclusive' user:ui-marker='enumerate'>
+              <groupfilter function='level-members' level='[none:Industry Sector:nk]' />
+              <groupfilter function='member' level='[none:Industry Sector:nk]' member='&quot;Agriculture&quot;' />
+            </groupfilter>
+          </filter>
+          <slices>
+            <column>[federated.18lz5ny1p4ypqa17nzsvq00ht3ag].[:Measure Names]</column>
+            <column>[federated.18lz5ny1p4ypqa17nzsvq00ht3ag].[none:Industry Sector:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane id='5' selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.18lz5ny1p4ypqa17nzsvq00ht3ag].[none:Industry Sector:nk]' />
+            </encodings>
+          </pane>
+        </panes>
+        <rows>[federated.18lz5ny1p4ypqa17nzsvq00ht3ag].[Multiple Values]</rows>
+        <cols>[federated.18lz5ny1p4ypqa17nzsvq00ht3ag].[:Measure Names]</cols>
+      </table>
+      <simple-id uuid='{B53D4BA2-9D3E-470A-9093-F331CB4D6332}' />
+    </worksheet>
+  </worksheets>
+  <dashboards>
+    <dashboard enable-sort-zone-taborder='true' name='Dashboard 1'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontalignment='1' fontcolor='#000000' fontname='Benton Sans Book'>                              AI Global Trends Dashboard</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <style />
+      <size maxheight='800' maxwidth='1800' minheight='800' minwidth='1800' sizing-mode='fixed' />
+      <zones>
+        <zone h='100000' id='4' type-v2='layout-basic' w='100000' x='0' y='0'>
+          <zone h='98000' id='21' param='vert' type-v2='layout-flow' w='99112' x='444' y='1000'>
+            <zone h='6750' id='22' type-v2='title' w='99112' x='444' y='1000'>
+              <zone-style>
+                <format attr='border-color' value='#000000' />
+                <format attr='border-style' value='none' />
+                <format attr='border-width' value='0' />
+                <format attr='margin' value='4' />
+              </zone-style>
+            </zone>
+            <zone h='91250' id='12' param='horz' type-v2='layout-flow' w='99112' x='444' y='7750'>
+              <zone h='91250' id='7' param='horz' type-v2='layout-flow' w='72334' x='444' y='7750'>
+                <zone h='91250' id='5' type-v2='layout-basic' w='72334' x='444' y='7750' />
+              </zone>
+              <zone fixed-size='482' h='91250' id='11' is-fixed='true' param='vert' type-v2='layout-flow' w='26778' x='72778' y='7750'>
+                <zone h='30416' id='13' name='AI Adoption by Industry 2025' pane-specification-id='0' param='[federated.0ddgp5u1xewnda1gdzdrr0lbz5rg].[none:2025 %:ok]' type-v2='color' w='26778' x='72778' y='7750'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                  </zone-style>
+                </zone>
+                <zone h='30416' id='15' name='Adoption Trends by Year' pane-specification-id='5' param='[federated.18lz5ny1p4ypqa17nzsvq00ht3ag].[none:Industry Sector:nk]' type-v2='color' w='26778' x='72778' y='38166'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                  </zone-style>
+                </zone>
+                <zone h='30418' id='17' name='AI Investment by Country 2024' pane-specification-id='0' param='[federated.0brkpdi06914bw1du3uio1gc3gtq].[none:Country / Region:nk]' type-v2='color' w='26778' x='72778' y='68582'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                  </zone-style>
+                </zone>
+              </zone>
+            </zone>
+          </zone>
+          <zone-style>
+            <format attr='border-color' value='#000000' />
+            <format attr='border-style' value='none' />
+            <format attr='border-width' value='0' />
+            <format attr='margin' value='8' />
+          </zone-style>
+        </zone>
+        <zone h='44000' id='10' name='AI Adoption by Industry 2025' w='28778' x='1833' y='4125' />
+        <zone h='45125' id='14' name='Adoption Trends by Year' w='36000' x='278' y='50250' />
+        <zone h='44500' id='16' name='AI Investment by Country 2024' w='31278' x='31444' y='7750' />
+        <zone h='15250' id='23' type-v2='text' w='33667' x='37278' y='56125'>
+          <formatted-text>
+            <run fontcolor='#000000' fontname='Benton Sans Book' fontsize='15'>Key Insight: The US remains the global leader in AI investment ($109B)
+Tableau gave me anxiety and headache</run>
+          </formatted-text>
+        </zone>
+        <zone forceUpdate='true' h='29500' id='24' type-v2='text' w='33667' x='37389' y='70875'>
+          <formatted-text>
+            <run fontcolor='#000000' fontname='Benton Sans Book' fontsize='15'> High adoption in Tech and Professional Services (80%+) indicates AI is moving from experimental use to core business operations.</run>
+          </formatted-text>
+        </zone>
+      </zones>
+      <devicelayouts>
+        <devicelayout auto-generated='true' name='Phone'>
+          <layout-options>
+            <title>
+              <formatted-text>
+                <run fontalignment='1' fontcolor='#000000' fontname='Benton Sans Book'>                              AI Global Trends Dashboard</run>
+              </formatted-text>
+            </title>
+          </layout-options>
+          <size maxheight='1300' minheight='1300' sizing-mode='vscroll' />
+          <zones>
+            <zone h='100000' id='28' type-v2='layout-basic' w='100000' x='0' y='0'>
+              <zone h='98000' id='27' param='vert' type-v2='layout-flow' w='99112' x='444' y='1000'>
+                <zone h='6750' id='22' type-v2='title' w='99112' x='444' y='1000'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='44000' id='10' is-fixed='true' name='AI Adoption by Industry 2025' w='28778' x='1833' y='4125'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone h='30416' id='13' name='AI Adoption by Industry 2025' pane-specification-id='0' param='[federated.0ddgp5u1xewnda1gdzdrr0lbz5rg].[none:2025 %:ok]' type-v2='color' w='26778' x='72778' y='7750'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='44500' id='16' is-fixed='true' name='AI Investment by Country 2024' w='31278' x='31444' y='7750'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone h='30418' id='17' name='AI Investment by Country 2024' pane-specification-id='0' param='[federated.0brkpdi06914bw1du3uio1gc3gtq].[none:Country / Region:nk]' type-v2='color' w='26778' x='72778' y='68582'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='45125' id='14' is-fixed='true' name='Adoption Trends by Year' w='36000' x='278' y='50250'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone h='30416' id='15' name='Adoption Trends by Year' pane-specification-id='5' param='[federated.18lz5ny1p4ypqa17nzsvq00ht3ag].[none:Industry Sector:nk]' type-v2='color' w='26778' x='72778' y='38166'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone h='15250' id='23' type-v2='text' w='33667' x='37278' y='56125'>
+                  <formatted-text>
+                    <run fontcolor='#000000' fontname='Benton Sans Book' fontsize='15'>Key Insight: The US remains the global leader in AI investment ($109B)
+Tableau gave me anxiety and headache</run>
+                  </formatted-text>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone forceUpdate='true' h='29500' id='24' type-v2='text' w='33667' x='37389' y='70875'>
+                  <formatted-text>
+                    <run fontcolor='#000000' fontname='Benton Sans Book' fontsize='15'> High adoption in Tech and Professional Services (80%+) indicates AI is moving from experimental use to core business operations.</run>
+                  </formatted-text>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+              </zone>
+              <zone-style>
+                <format attr='border-color' value='#000000' />
+                <format attr='border-style' value='none' />
+                <format attr='border-width' value='0' />
+                <format attr='margin' value='8' />
+              </zone-style>
+            </zone>
+          </zones>
+        </devicelayout>
+      </devicelayouts>
+      <simple-id uuid='{F9D6F6A3-90E3-452B-811F-3067772C1166}' />
+    </dashboard>
+  </dashboards>
+  <windows saved-dpi-scale-factor='1.5' source-height='198'>
+    <window class='worksheet' name='AI Adoption by Industry 2025'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='30'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.0ddgp5u1xewnda1gdzdrr0lbz5rg].[none:2025 %:ok]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight>
+          <color-one-way>
+            <field>[federated.0ddgp5u1xewnda1gdzdrr0lbz5rg].[none:2025 %:ok]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{F2377451-441E-461F-AC7F-DEC06D174A84}' />
+    </window>
+    <window class='worksheet' name='Adoption Trends by Year'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+            <card type='measures' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='30'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='100'>
+            <card pane-specification-id='5' param='[federated.18lz5ny1p4ypqa17nzsvq00ht3ag].[none:Industry Sector:nk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight>
+          <color-one-way>
+            <field>[federated.18lz5ny1p4ypqa17nzsvq00ht3ag].[:Measure Names]</field>
+            <field>[federated.18lz5ny1p4ypqa17nzsvq00ht3ag].[none:Industry Sector:nk]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{4DEE34C4-D706-4BB2-BD41-BB4FB9BDBA5C}' />
+    </window>
+    <window class='worksheet' name='AI Investment by Country 2024'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='30'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.0brkpdi06914bw1du3uio1gc3gtq].[none:Country / Region:nk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight>
+          <color-one-way>
+            <field>[federated.0brkpdi06914bw1du3uio1gc3gtq].[none:Country / Region:nk]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{100F363A-B724-4F34-BAE0-D1374FA1860E}' />
+    </window>
+    <window class='dashboard' maximized='true' name='Dashboard 1'>
+      <viewpoints>
+        <viewpoint name='AI Adoption by Industry 2025'>
+          <zoom type='entire-view' />
+          <highlight>
+            <color-one-way>
+              <field>[federated.0ddgp5u1xewnda1gdzdrr0lbz5rg].[none:2025 %:ok]</field>
+            </color-one-way>
+          </highlight>
+        </viewpoint>
+        <viewpoint name='AI Investment by Country 2024'>
+          <zoom type='entire-view' />
+          <highlight>
+            <color-one-way>
+              <field>[federated.0brkpdi06914bw1du3uio1gc3gtq].[none:Country / Region:nk]</field>
+            </color-one-way>
+          </highlight>
+        </viewpoint>
+        <viewpoint name='Adoption Trends by Year'>
+          <zoom type='entire-view' />
+          <highlight>
+            <color-one-way>
+              <field>[federated.18lz5ny1p4ypqa17nzsvq00ht3ag].[none:Industry Sector:nk]</field>
+            </color-one-way>
+          </highlight>
+        </viewpoint>
+      </viewpoints>
+      <active id='-1' />
+      <device-preview selected='Desktop' visible='true' />
+      <simple-id uuid='{B05257A2-8A87-449F-A647-452566539CE7}' />
+    </window>
+  </windows>
+  <thumbnails>
+    <thumbnail height='192' name='AI Adoption by Industry 2025' width='192'>
+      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
+      AAAAAElFTkSuQmCC
+    </thumbnail>
+    <thumbnail height='192' name='AI Investment by Country 2024' width='192'>
+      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
+      oijK/wfaLoVypLyVWwAAAABJRU5ErkJggg==
+    </thumbnail>
+    <thumbnail height='192' name='Adoption Trends by Year' width='192'>
+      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
+    </thumbnail>
+    <thumbnail height='192' name='Dashboard 1' width='192'>
+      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
+      84j/B8yhBWFuTSzlAAAAAElFTkSuQmCC
+    </thumbnail>
+  </thumbnails>
+</workbook>

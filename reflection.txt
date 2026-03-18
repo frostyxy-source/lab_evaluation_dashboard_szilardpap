@@ -1,0 +1,16 @@
+Reflection
+
+Technical Challenges & The "Ghost Sheet" Issue
+The primary challenge during this lab was managing multiple independent tables from a single Excel workbook. I encountered a significant "Ghost Sheet" issue where visualizations would disappear or show red errors due to Tableau's default "Relationship" behavior. Because the datasets (Investment by Country vs. Adoption by Industry) did not share a common primary key, forcing a relationship caused the data to nullify. Resolving this required a deep dive into data source management—specifically learning how to treat the tables as independent data sources and using "Replace References" to fix broken pills on the shelves.
+
+Communication Layer Principles
+In line with the "Communication Layer" principles, I focused on making the dashboard accessible to non-technical stakeholders. I prioritized:
+
+Actionable Insights: Adding an Executive Summary to explain the "So What" behind the numbers.
+
+Clarity over Complexity: Using clean bar charts and consistent color-coding by category.
+
+Interactive Context: Ensuring the dashboard wasn't just a static image, but a tool for exploration.
+
+Critique of the End Product
+While the final dashboard successfully communicates the key AI trends, it is not yet at the level of visual "polish" I originally envisioned. Given the significant time spent troubleshooting the data connection issues, I had less time to focus on advanced aesthetic formatting (such as custom padding, advanced typography, or more complex drill-down parameters). However, the dashboard is fully functional and accurately translates technical data into a business-ready format, meeting the core objectives of the lab.

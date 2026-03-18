@@ -1,0 +1,7 @@
+Data Source Documentation
+
+Source Selection: I chose to use the AI_Global_Trends_Dataset.xlsx provided in class rather than the generated sample data because I found the specific metrics on global AI investment and industry adoption to be more relevant and impactful for a stakeholder presentation.
+
+Data Content: The dataset contains verified figures from the Stanford AI Index 2025 and McKinsey State of AI reports, covering private investment by country (in USD Billions) and global adoption rates across sectors like Technology, Finance, and Healthcare.
+
+Structure: The data is organized into specialized tables, allowing for both a year-over-year trend analysis and a categorical breakdown of current AI leadership.
